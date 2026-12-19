@@ -20,7 +20,7 @@ function TalkComponent() {
 
       <div className="talk-links">
 
-        <a href="mailto:tuemail@gmail.com">
+        <a href="mailto:brunofredes99@gmail.com">
 
           <MdEmail className="talk-icon" />
 
@@ -29,7 +29,7 @@ function TalkComponent() {
         </a>
 
         <a
-          href="https://linkedin.com/in/tuperfil"
+          href="https://www.linkedin.com/in/fredes-bruno-183235260/"
           target="_blank"
           rel="noreferrer"
         >
@@ -41,7 +41,7 @@ function TalkComponent() {
         </a>
 
         <a
-          href="https://github.com/tuusuario"
+          href="https://github.com/BrunoFredes"
           target="_blank"
           rel="noreferrer"
         >

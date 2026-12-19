@@ -1,6 +1,6 @@
 import './App.css';
 
-import NavbarComponent from './components/NavbarComponent/navbarComponent';
+import NavbarComponent from './components/NavbarComponent/NavbarComponent';
 import HeroComponent from './components/HeroComponent/HeroComponent';
 import AboutComponent from './components/AboutComponent/AboutComponent';
 import SkillsComponent from './components/SkillsComponent/SkillsComponent';
