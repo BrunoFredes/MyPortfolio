@@ -31,7 +31,7 @@ function AboutComponent() {
         <p>
           Actualmente desarrollo proyectos
           Full Stack utilizando React,
-          TypeScript, ASP.NET y PostgreSQL.
+          TypeScript, ASP.NET y PostgreSQL entre otros.
         </p>
 
         <button className="about-btn">
