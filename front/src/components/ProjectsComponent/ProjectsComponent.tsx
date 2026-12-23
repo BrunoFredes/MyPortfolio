@@ -39,8 +39,7 @@ const projects: Project[] = [
       "Aplicación de gestión de caja para veterinarias CRUD completo, registro de ventas y control de inventario.",
     technologies:
       "React • TypeScript • Node.js • PostgreSQL",
-    github: "https://github.com/BrunoFredes/jira-chill-project",
-    demo: "https://jira-chill-project.vercel.app/",
+    demo: "https://veterinaria-demo-lyart.vercel.app/",
   },
   {
     title: "Jira-Chill-Project",
@@ -62,7 +61,8 @@ const projects: Project[] = [
       "Landing moderna enfocada en diseño responsive y experiencia de usuario.",
     technologies:
       "HTML • CSS • React",
-    demo: "https://nutrition-landing-page-cyan.vercel.app/"
+    demo: "https://nutrition-landing-page-cyan.vercel.app/",
+    github: "https://github.com/BrunoFredes/nutrition-landing-page"
   },
 
 ];
