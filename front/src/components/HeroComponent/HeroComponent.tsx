@@ -29,14 +29,16 @@ function HeroComponent() {
         </p>
 
         <div className="hero-buttons">
-
-          <button className="primary-btn">
-            <a href="#Projects"></a>Ver mis proyectos
-          </button>
-
-          <button className="secondary-btn">
-           <a href="#contact">Contactame</a>
-          </button>
+          <a href="#projects">
+            <button className="primary-btn">
+              Ver mis proyecto
+            </button>
+          </a>
+          <a href="#contact">
+            <button className="secondary-btn">
+            Contactame
+            </button>
+          </a>
 
         </div>
 
