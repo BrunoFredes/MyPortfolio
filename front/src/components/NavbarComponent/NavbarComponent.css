@@ -127,6 +127,27 @@
 .mobile-menu a:hover{
     color:#8b7cff;
 }
+.cv-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    text-decoration: none;
+    font-size: 1rem;
+}
+.mobile-cv-button {
+    padding: 12px;
+    border: 1px solid #8b7cff;
+    border-radius: 12px;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.mobile-cv-button:hover {
+    background: #8b7cff;
+}
 @media (max-width: 1024px){
 
     .navbar{
