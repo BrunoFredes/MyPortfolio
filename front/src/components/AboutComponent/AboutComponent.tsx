@@ -18,7 +18,7 @@ function AboutComponent() {
         <p>
           Soy estudiante de la Tecnicatura
           Universitaria en Programación
-          en la UTN FRLP.
+          en la UTN Concordia (Universidad Tecnológica Nacional - Facultad Regional Concordia Entre Ríos).
         </p>
 
         <p>
